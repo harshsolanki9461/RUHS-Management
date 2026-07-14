@@ -1,0 +1,146 @@
+{
+  "departments": [
+    {
+      "_id": "6a358b3b1f9cbdbcad4c6307",
+      "name": "General OPD",
+      "slug": "general-opd",
+      "avgConsultMinutes": 6,
+      "isEmergencyActive": false,
+      "lastTokenNumber": 0,
+      "createdAt": "2026-06-19T18:32:27.869Z",
+      "updatedAt": "2026-06-19T18:32:27.869Z"
+    },
+    {
+      "_id": "6a358b3b1f9cbdbcad4c6308",
+      "name": "Surgery",
+      "slug": "surgery",
+      "avgConsultMinutes": 15,
+      "isEmergencyActive": false,
+      "lastTokenNumber": 1,
+      "createdAt": "2026-06-19T18:32:27.869Z",
+      "updatedAt": "2026-06-19T18:35:31.006Z"
+    },
+    {
+      "_id": "6a358b3b1f9cbdbcad4c6309",
+      "name": "Orthopedics",
+      "slug": "orthopedics",
+      "avgConsultMinutes": 10,
+      "isEmergencyActive": false,
+      "lastTokenNumber": 0,
+      "createdAt": "2026-06-19T18:32:27.869Z",
+      "updatedAt": "2026-06-19T18:32:27.869Z"
+    },
+    {
+      "_id": "6a358b3b1f9cbdbcad4c630a",
+      "name": "Pediatrics",
+      "slug": "pediatrics",
+      "avgConsultMinutes": 8,
+      "isEmergencyActive": false,
+      "lastTokenNumber": 0,
+      "createdAt": "2026-06-19T18:32:27.869Z",
+      "updatedAt": "2026-06-19T18:32:27.869Z"
+    }
+  ],
+  "doctors": [
+    {
+      "_id": "6a358b3b1f9cbdbcad4c630b",
+      "shiftStart": "09:00",
+      "shiftEnd": "17:00",
+      "createdAt": "2026-06-19T18:32:27.869Z",
+      "updatedAt": "2026-06-19T18:35:00.387Z",
+      "name": "Dr. Sharma",
+      "department": "6a358b3b1f9cbdbcad4c6307",
+      "status": "break"
+    },
+    {
+      "_id": "6a358b3b1f9cbdbcad4c630c",
+      "shiftStart": "09:00",
+      "shiftEnd": "17:00",
+      "createdAt": "2026-06-19T18:32:27.869Z",
+      "updatedAt": "2026-06-19T18:35:12.062Z",
+      "name": "Dr. Verma",
+      "department": "6a358b3b1f9cbdbcad4c6308",
+      "status": "break"
+    },
+    {
+      "_id": "6a358b3b1f9cbdbcad4c630d",
+      "shiftStart": "09:00",
+      "shiftEnd": "17:00",
+      "createdAt": "2026-06-19T18:32:27.869Z",
+      "updatedAt": "2026-06-19T18:32:27.869Z",
+      "name": "Dr. Singh",
+      "department": "6a358b3b1f9cbdbcad4c6309",
+      "status": "break"
+    },
+    {
+      "_id": "6a358b3b1f9cbdbcad4c630e",
+      "shiftStart": "09:00",
+      "shiftEnd": "17:00",
+      "createdAt": "2026-06-19T18:32:27.869Z",
+      "updatedAt": "2026-06-19T18:32:27.869Z",
+      "name": "Dr. Gupta",
+      "department": "6a358b3b1f9cbdbcad4c630a",
+      "status": "available"
+    }
+  ],
+  "inventory": [
+    {
+      "_id": "6a358b3b1f9cbdbcad4c630f",
+      "createdAt": "2026-06-19T18:32:27.869Z",
+      "updatedAt": "2026-06-19T18:32:27.869Z",
+      "name": "Paracetamol 500mg",
+      "category": "medicine",
+      "department": "6a358b3b1f9cbdbcad4c6307",
+      "quantity": 120,
+      "unit": "strips",
+      "lowStockThreshold": 20
+    },
+    {
+      "_id": "6a358b3b1f9cbdbcad4c6310",
+      "createdAt": "2026-06-19T18:32:27.869Z",
+      "updatedAt": "2026-06-19T18:32:27.869Z",
+      "name": "Surgical bandages",
+      "category": "supply",
+      "department": "6a358b3b1f9cbdbcad4c6308",
+      "quantity": 4,
+      "unit": "rolls",
+      "lowStockThreshold": 10
+    },
+    {
+      "_id": "6a358b3b1f9cbdbcad4c6311",
+      "createdAt": "2026-06-19T18:32:27.869Z",
+      "updatedAt": "2026-06-19T18:32:27.869Z",
+      "name": "IV fluid bags",
+      "category": "supply",
+      "department": "6a358b3b1f9cbdbcad4c6308",
+      "quantity": 0,
+      "unit": "bags",
+      "lowStockThreshold": 5
+    },
+    {
+      "_id": "6a358b3b1f9cbdbcad4c6312",
+      "createdAt": "2026-06-19T18:32:27.869Z",
+      "updatedAt": "2026-06-19T18:32:27.869Z",
+      "name": "Antiseptic solution",
+      "category": "medicine",
+      "department": "6a358b3b1f9cbdbcad4c6309",
+      "quantity": 30,
+      "unit": "bottles",
+      "lowStockThreshold": 8
+    }
+  ],
+  "tokens": [
+    {
+      "_id": "6a358bf3813bb70336bf0453",
+      "tokenNumber": 1,
+      "department": "6a358b3b1f9cbdbcad4c6308",
+      "patientName": "Harsh",
+      "type": "normal",
+      "severity": null,
+      "status": "waiting",
+      "declaredAt": "2026-06-19T18:35:31.007Z",
+      "createdAt": "2026-06-19T18:35:31.007Z",
+      "updatedAt": "2026-06-19T18:35:31.007Z"
+    }
+  ]
+}
